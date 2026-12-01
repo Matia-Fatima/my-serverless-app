@@ -1,0 +1,15 @@
+
+{
+  "name": "my-serverless-app-api",
+  "version": "1.0.0",
+  "description": "Azure serverless signup and login API",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.7.2",
+    "@azure/cosmos": "^4.5.1",
+    "bcryptjs": "^2.4.3"
+  }
+}
